@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Sorties du robot
+logs_photos/
+obstacle_*.jpg
+
+# Entraînement YOLO (gros fichiers)
+runs/
+data.zip
+*.zip
+
+# Modèles de test téléchargés automatiquement
+yolo11n.pt
+
+# Divers
+.ipynb_checkpoints/
+.DS_Store
