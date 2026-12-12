@@ -1,0 +1,11 @@
+# Vision / IA
+ultralytics
+opencv-python
+
+# Matériel (Raspberry Pi + Adeept Robot HAT)
+adafruit-blinka                     # fournit les modules board / busio
+adafruit-circuitpython-pca9685
+adafruit-circuitpython-motor
+gpiozero
+# Sous Ubuntu sur Raspberry Pi, gpiozero peut nécessiter un backend GPIO :
+# lgpio
